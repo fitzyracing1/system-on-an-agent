@@ -38,6 +38,14 @@ soa --addon path/to/addon.py run "echo hello"
 
 Entry points in the `soa.addons` group are also reserved for later discovery; none ship with the core.
 
+## Examples
+
+- `examples/audit_log` — records every plan, step, result, and error to a JSONL file (`SOA_AUDIT_LOG`, default `./soa-audit.jsonl`).
+
+```bash
+soa --addon examples/audit_log run "echo hello then remember hi"
+```
+
 ## Future add-ons (placeholders only)
 
 These names are reserved so later work can plug in without a core redesign. **There is no implementation and no dependency for either one in this repository.**
